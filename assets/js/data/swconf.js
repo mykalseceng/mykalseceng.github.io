@@ -1,0 +1,1 @@
+const swconf = { cacheName: 'chirpy-1796098184',resources: [ '/assets/css/jekyll-theme-chirpy.css', '/', '/categories/', '/tags/', '/archives/', '/cves/', '/about/', ], interceptor: {paths: [ ],urlPrefixes: [ ] }, purge: false };
